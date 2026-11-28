@@ -3,41 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4efe5">
+  <meta name="theme-color" content="#faf5f6">
   <title>Андрей и Мария — свадебный альбом</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #f4efe5;
-      color: #322c28;
-      font: 17px/1.6 system-ui, sans-serif;
-    }
-    main {
-      max-width: 574px;
-      margin: clamp(32px, 12vh, 120px) auto;
-      padding: 0 clamp(24px, 6vw, 48px);
-    }
-    header {
-      border-top: 2px solid #794357;
-      padding: 20px 0 0;
-      color: #794357;
-      font: italic 22px/1.4 Georgia, serif;
-    }
-    h1 {
-      margin: 24px 0 16px;
-      font: normal clamp(42px, 10vw, 72px)/1.05 Georgia, serif;
-    }
-    .date { color: #794357; }
-    .message { margin: 32px 0 0; max-width: 34ch; }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main>
-    <header>Свадебный альбом</header>
-    <h1>Андрей и Мария</h1>
-    <time class="date" datetime="2027-07-17">17 июля 2027</time>
-    <p class="message">Здесь можно будет поделиться фотографиями и видео со свадьбы. Загрузка откроется позже.</p>
+    <p class="countdown" hidden>
+      <strong>
+        <span class="countdown-unit"><span id="countdown-hours"></span><small>ч</small></span>
+        <span class="countdown-unit"><span id="countdown-minutes"></span><small>мин</small></span>
+        <span class="countdown-unit"><span id="countdown-seconds"></span><small>сек</small></span>
+      </strong>
+      <span class="countdown-label">До регистрации</span>
+    </p>
+    <article class="album" aria-labelledby="couple">
+      <div class="frame" aria-hidden="true"><span></span></div>
+      <div class="illustration">
+        <img src="couple.png" width="1024" height="1536" alt="">
+      </div>
+      <p class="eyebrow">Свадебный альбом</p>
+      <h1 id="couple"><span>Андрей</span> <span><em>и</em> Мария</span></h1>
+      <div class="divider" aria-hidden="true">♥</div>
+      <time datetime="2027-07-17">17.07.2027</time>
+      <section class="stub" aria-label="Фото и видео гостей">
+        <p class="message">Здесь можно будет поделиться фотографиями и видео со свадьбы.</p>
+        <nav class="actions" aria-label="Разделы сайта">
+          <details>
+            <summary class="action primary">Загрузить файл в альбом</summary>
+            <p>Загрузка откроется позже.</p>
+          </details>
+          <details>
+            <summary class="action">Открыть альбом</summary>
+            <p>Альбом пока закрыт. Загляните сюда после свадьбы.</p>
+          </details>
+          <a class="action" href="wedding.html">Информация о свадьбе</a>
+        </nav>
+      </section>
+    </article>
   </main>
+  <script src="countdown.js" defer></script>
 </body>
 </html>
