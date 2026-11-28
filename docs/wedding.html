@@ -8,9 +8,9 @@
   <style>
     * { box-sizing: border-box }
     body { margin: 0; background: #f9f3ee; color: #41272a; font: 16px/1.55 system-ui, sans-serif }
-    main, header, footer { width: min(1100px, calc(100% - 40px)); margin-inline: auto }
+    main, header { width: min(1100px, calc(100% - 40px)); margin-inline: auto }
     header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 20px 0; border-bottom: 1px solid #dbc9be }
-    header strong, footer { font: 22px Georgia, serif }
+    header strong { font: 22px Georgia, serif }
     a { color: #67263a; text-underline-offset: 4px }
     a:focus-visible { outline: 3px solid #92465e; outline-offset: 4px }
     .intro { margin: 32px 0; display: grid; grid-template-columns: 1.24fr 1fr; background: #eee0d7; border: 1px solid #dbc9be }
@@ -24,7 +24,6 @@
     dt { display: grid; grid-template-columns: 5rem 1fr; gap: 1rem; align-items: baseline; font: normal clamp(22px, 3vw, 34px)/1.2 Georgia, serif }
     dt time { color: #853d51; font-style: italic; font-variant-numeric: tabular-nums }
     dd { margin: 6px 0 0 6rem }
-    footer { margin-top: 55px; padding: 24px 0; border-top: 1px solid #dbc9be; color: #67263a }
     @media (max-width: 680px) {
       .intro { margin-top: 20px; grid-template-columns: 1fr }
       .cover { grid-row: 1; aspect-ratio: 1.9 }
@@ -64,6 +63,5 @@
         </div>
       </dl>
   </main>
-  <footer>Андрей и Мария · 17.07.2027</footer>
 </body>
 </html>
